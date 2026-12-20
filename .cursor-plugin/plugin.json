@@ -1,0 +1,15 @@
+{
+  "name": "ink-card",
+  "version": "1.0.0",
+  "description": "Send real ballpoint-ink handwritten greeting and thank-you cards on heavyweight cotton cardstock, with optional physical Starbucks, Amazon, Target, or Visa gift card inserts.",
+  "displayName": "InkCardHQ",
+  "publisher": "irl-mcps",
+  "homepage": "https://inkcardhq.com",
+  "repository": "https://github.com/IRL-MCPs/ink-card-mcp",
+  "logo": "./assets/icon.png",
+  "mcpServers": {
+    "ink-card": {
+      "url": "https://inkcardhq.com/mcp"
+    }
+  }
+}

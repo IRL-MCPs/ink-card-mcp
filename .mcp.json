@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ink-card": {
+      "type": "http",
+      "url": "https://inkcardhq.com/mcp"
+    }
+  }
+}
